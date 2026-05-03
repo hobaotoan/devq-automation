@@ -1,0 +1,19 @@
+# Environment files (may contain secrets)
+.env*
+
+# Playwright output
+test-results/
+playwright-report/
+
+# DevantQ local data (test history)
+.devantq/
+
+# Dependencies
+node_modules/
+test-results.zip
+jira_latest.json
+allure-results/
+playwright-report/
+test-results/
+.env
+.env.*

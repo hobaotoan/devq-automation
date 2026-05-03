@@ -1,0 +1,15 @@
+{
+  "name": "devq-automation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "bunx playwright test",
+    "test:report": "bunx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "allure-playwright": "^3.7.1",
+    "dotenv": "^17.4.2",
+    "typescript": "^5"
+  }
+}
