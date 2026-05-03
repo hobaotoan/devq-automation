@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-6: Retrieve full products and brands lists', () => {
+test.describe('DT-6: API - Product and Brand Listings Retrieval', () => {
 
   test('GET products list @api @functional @high', async ({ apiUtils }) => {
     const response = await apiUtils.getProductsList();

@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-4: Add product to cart and checkout', () => {
+test.describe('DT-4: Shopping - Product Purchase and Checkout Workflow', () => {
   const email = process.env.VALID_USER_EMAIL || 'testautomationuser123@example.com';
   const password = process.env.VALID_USER_PASSWORD || 'SecretPassword123!';
 

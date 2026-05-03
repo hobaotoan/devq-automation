@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-5: Contact us form submission', () => {
+test.describe('DT-5: Support - Contact Us Form Submission', () => {
 
   test('Submit contact us form @functional @medium', async ({ homePage, contactUsPage, page }) => {
     await homePage.navigate('/');

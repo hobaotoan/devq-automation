@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-3: Product search and detail view', () => {
+test.describe('DT-3: Products - Product Search and Detail Information', () => {
 
   test('Search and view product @functional @high', async ({ homePage, productsPage, productDetailPage, page }) => {
     await homePage.navigate('/');

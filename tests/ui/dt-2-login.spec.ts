@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-2: Login and logout with valid credentials', () => {
+test.describe('DT-2: Authentication - Login and Logout with Valid Credentials', () => {
   const email = process.env.VALID_USER_EMAIL || 'testautomationuser123@example.com';
   const password = process.env.VALID_USER_PASSWORD || 'SecretPassword123!';
 

@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-7: Search products by keyword via API', () => {
+test.describe('DT-7: API - Product Search via Keyword Parameters', () => {
 
   const searchKeywords = ['top', 'tshirt', 'jean', 'TOP'];
 

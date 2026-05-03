@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-1: User registration with valid details', () => {
+test.describe('DT-1: Authentication - User Registration Flow', () => {
   // Requirement updated: "NOTHING TO DO → PLEASE IGNORE THIS TICKET"
   test.skip('DT-1 is deprecated', () => {
     // Ticket DT-1 has been explicitly skipped based on the Jira update.

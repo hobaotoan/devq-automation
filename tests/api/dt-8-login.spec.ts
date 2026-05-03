@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-8: Verify login — valid and invalid and missing params', () => {
+test.describe('DT-8: API - Authentication and Login Validation', () => {
 
   const validEmail = process.env.VALID_USER_EMAIL || 'testautomationuser123@example.com';
   const validPassword = process.env.VALID_USER_PASSWORD || 'SecretPassword123!';

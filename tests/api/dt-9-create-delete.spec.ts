@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-9: Create and delete a user account via API', () => {
+test.describe('DT-9: API - User Account Creation and Deletion Lifecycle', () => {
   const email = `api_user_${Date.now()}@example.com`;
   const password = 'ApiPassword123!';
 

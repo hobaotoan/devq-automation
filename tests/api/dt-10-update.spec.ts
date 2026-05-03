@@ -1,6 +1,6 @@
 import { test, expect } from '../../utils/fixtures';
 
-test.describe('DT-10: Update user account and retrieve by email', () => {
+test.describe('DT-10: API - User Profile Update and Information Retrieval', () => {
   const email = `update_user_${Date.now()}@example.com`;
   const password = 'ApiPassword123!';
 
